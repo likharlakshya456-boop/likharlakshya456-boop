@@ -102,7 +102,7 @@ lakshya = {
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,laravel,php,react,nextjs,tailwind,html,css,javascript,typescript,mysql,git,github,linux,cloudflare,netlify,docker,figma&theme=dark" alt="Core tools: Python, FastAPI, Flask, Laravel, PHP, React, Next.js, Tailwind, HTML, CSS, JavaScript, TypeScript, MySQL, Git, GitHub, Linux, Cloudflare, Netlify, Docker, Figma" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,flask,laravel,php,react,nextjs,tailwind,html,css,js,ts,mysql,git,github,linux,cloudflare,netlify,docker,figma&theme=dark" alt="Core tools: Python, FastAPI, Flask, Laravel, PHP, React, Next.js, Tailwind, HTML, CSS, JavaScript, TypeScript, MySQL, Git, GitHub, Linux, Cloudflare, Netlify, Docker, Figma" />
 
 </div>
 
@@ -140,7 +140,7 @@ lakshya = {
 
   <br/><br/>
 
-  <img src="https://github-profile-trophy.vercel.app/?username=likharlakshya456-boop&no-frame=true&no-bg=true&row=2&column=4&margin-w=8&margin-h=8&title_color=38bdf8&text_color=cbd5e1&ring_color=818cf8" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=likharlakshya456-boop&no-frame=true&no-bg=true&row=2&column=4&margin-w=8&margin-h=8" alt="GitHub Trophies" />
 
 </div>
 
@@ -150,7 +150,7 @@ lakshya = {
 
 <div align="center">
 
-  <img src="https://activity-graph.vercel.app/graph?username=likharlakshya456-boop&bg_color=0b1222&color=cbd5e1&line=38bdf8&point=818cf8&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=likharlakshya456-boop&bg_color=0b1222&color=cbd5e1&line=38bdf8&point=818cf8&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
   <br/><br/>
 
