@@ -21,9 +21,12 @@
   <p align="center">
     <a href="https://github.com/likharlakshya456-boop"><img src="https://img.shields.io/github/followers/likharlakshya456-boop?style=for-the-badge&logo=github&label=Follow&logoColor=white&labelColor=38bdf8&color=0f172a" alt="GitHub followers" /></a>
     <img src="https://komarev.com/ghpvc/?username=likharlakshya456-boop&style=for-the-badge&color=818cf8&label=Profile+views&label_color=0f172a" alt="Profile views" />
+    <img src="https://img.shields.io/github/last-commit/likharlakshya456-boop/likharlakshya456-boop?style=for-the-badge&color=0f172a&label=Last+commit&labelColor=34d399" alt="Last commit" />
   </p>
 
 </div>
+
+<img src="./assets/ribbon.svg" width="100%" alt="Available now for freelance, collaborations and contract builds" />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -40,6 +43,13 @@ lakshya = {
     "stats":     {"public_repos": 8, "live_systems": 4, "backtest_strategies": 23},
 }
 ```
+
+<div align="center">
+  <img src="https://img.shields.io/github/repos/likharlakshya456-boop?style=for-the-badge&label=Public+repos&labelColor=818cf8&color=0f172a" alt="Public repositories" />
+  <img src="https://img.shields.io/badge/Live_systems-4-0f172a?style=for-the-badge&labelColor=34d399" alt="4 live systems" />
+  <img src="https://img.shields.io/badge/Backtest_strategies-23-0f172a?style=for-the-badge&labelColor=38bdf8" alt="23 backtest strategies" />
+  <img src="https://img.shields.io/badge/Shipped_since-2026-0f172a?style=for-the-badge&labelColor=c084fc" alt="Shipping since 2026" />
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -96,6 +106,14 @@ lakshya = {
   Also live: <a href="https://likharlakshya456-boop.github.io/assingment/"><strong>Due</strong> — Responsive Invoice Tracking Landing Page</a> (Zero-dependency HTML/CSS/JS · WCAG-focused · <a href="https://github.com/likharlakshya456-boop/assingment">Source</a>)
 </p>
 
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=likharlakshya456-boop&repo=bharat-market-lab&bg_color=0b1222&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&hide_border=true&border_radius=16" alt="Bharat Market Lab repo card" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=likharlakshya456-boop&repo=agentic-ai-workflow-engine&bg_color=0b1222&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&hide_border=true&border_radius=16" alt="Agentic AI Workflow Engine repo card" />
+  <br/><br/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=likharlakshya456-boop&repo=fieldnote-site-studio&bg_color=0b1222&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&hide_border=true&border_radius=16" alt="Fieldnote Site Studio repo card" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=likharlakshya456-boop&repo=My-website-&bg_color=0b1222&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&hide_border=true&border_radius=16" alt="Socialkaroo & Maison Noire repo card" />
+</div>
+
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ### 🛠️ Toolbox &amp; Architecture
@@ -143,6 +161,17 @@ lakshya = {
   <img src="https://github-profile-trophy.vercel.app/?username=likharlakshya456-boop&no-frame=true&no-bg=true&row=2&column=4&margin-w=8&margin-h=8" alt="GitHub Trophies" />
 
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### 🔔 Recent Activity
+
+<div align="center">
+  <sub>Auto-updated by GitHub Actions — latest pull requests, issues &amp; releases</sub>
+</div>
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
