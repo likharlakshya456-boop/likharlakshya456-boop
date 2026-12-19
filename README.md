@@ -1,19 +1,27 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="Lakshya Likhar — Full-Stack Developer, Python Automation & AI Workflows" />
+  <img src="./assets/avatar.svg" width="150" alt="Lakshya Likhar monogram" />
 
-<br/><br/>
+  <br/><br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+autonomous+multi-agent+DAG+workflows;Shipping+fast+full-stack+apps+%26+research+dashboards;Python+%E2%80%A2+FastAPI+%E2%80%A2+React.js+%E2%80%A2+Laravel+%E2%80%A2+Automation;Evidence-first+engineering+with+zero+fluff)](https://git.io/typing-svg)
+  <img src="./assets/hero-banner.svg" width="100%" alt="Lakshya Likhar — Full-Stack Developer, Python Automation & AI Workflows" />
 
-<br/>
+  <br/><br/>
 
-<p align="center">
-  <a href="https://lakshya-digital.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Live Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/lakshya-likhar-a0648a447/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://builder.aws.com/community/@lakshyalikhar"><img src="https://img.shields.io/badge/AWS_Builder-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS Builder Profile" /></a>
-  <a href="mailto:likharlakshya456@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+autonomous+multi-agent+DAG+workflows;Shipping+fast+full-stack+apps+%26+research+dashboards;Python+%E2%80%A2+FastAPI+%E2%80%A2+React.js+%E2%80%A2+Laravel+%E2%80%A2+Automation;Evidence-first+engineering+with+zero+fluff)](https://git.io/typing-svg)
+
+  <br/>
+
+  <p align="center">
+    <a href="https://lakshya-digital.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Live Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/lakshya-likhar-a0648a447/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://builder.aws.com/community/@lakshyalikhar"><img src="https://img.shields.io/badge/AWS_Builder-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS Builder Profile" /></a>
+    <a href="mailto:likharlakshya456@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
+  <p align="center">
+    <a href="https://github.com/likharlakshya456-boop"><img src="https://img.shields.io/github/followers/likharlakshya456-boop?style=for-the-badge&logo=github&label=Follow&logoColor=white&labelColor=38bdf8&color=0f172a" alt="GitHub followers" /></a>
+    <img src="https://komarev.com/ghpvc/?username=likharlakshya456-boop&style=for-the-badge&color=818cf8&label=Profile+views&label_color=0f172a" alt="Profile views" />
+  </p>
 
 </div>
 
@@ -23,17 +31,19 @@
 
 ```python
 lakshya = {
-    "role":     "Full-Stack & Python Automation Developer",
-    "brand":    "Socialkaroo (Indore, India)",
-    "focus":    ["Multi-Agent DAGs", "REST APIs", "Web Apps", "Data Pipelines"],
+    "role":      "Full-Stack & Python Automation Developer",
+    "brand":     "Socialkaroo (Indore, India)",
+    "focus":     ["Multi-Agent DAGs", "REST APIs", "Web Apps", "Data Pipelines"],
     "principle": "Ship live demos. Verify every claim. Keep systems lean.",
-    "shipped":  ["Bharat Market Lab", "Agentic AI Workflow Engine", "Fieldnote Site Studio"],
+    "shipped":   ["Bharat Market Lab", "Agentic AI Workflow Engine", "Fieldnote Site Studio"],
+    "now":       "Scaling agentic workflows + Indian market research tooling",
+    "stats":     {"public_repos": 8, "live_systems": 4, "backtest_strategies": 23},
 }
 ```
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### Featured Shipped Systems
+### 🚀 Featured Shipped Systems
 
 <table>
   <tr>
@@ -88,7 +98,15 @@ lakshya = {
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### Architecture & Stack
+### 🛠️ Toolbox &amp; Architecture
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,laravel,php,react,nextjs,tailwind,html,css,javascript,typescript,mysql,git,github,linux,cloudflare,netlify,docker,figma&theme=dark" alt="Core tools: Python, FastAPI, Flask, Laravel, PHP, React, Next.js, Tailwind, HTML, CSS, JavaScript, TypeScript, MySQL, Git, GitHub, Linux, Cloudflare, Netlify, Docker, Figma" />
+
+</div>
+
+<br/>
 
 <img src="./assets/system-map.svg" width="100%" alt="End-to-end delivery flow: Interfaces, Backend and Data, AI and Automation, Ship and Edge" />
 
@@ -108,26 +126,42 @@ lakshya = {
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### Activity & Languages
+### 📊 GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=likharlakshya456-boop&show_icons=true&hide_rank=true&hide_border=true&bg_color=0b1222&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&ring_color=34d399" alt="GitHub Stats" />
-&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likharlakshya456-boop&layout=compact&hide_border=true&bg_color=0b1222&title_color=38bdf8&text_color=cbd5e1" alt="Most Used Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=likharlakshya456-boop&show_icons=true&hide_rank=true&hide_border=true&bg_color=0b1222&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&ring_color=34d399" alt="GitHub Stats" />
+  &nbsp;
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likharlakshya456-boop&layout=compact&hide_border=true&bg_color=0b1222&title_color=38bdf8&text_color=cbd5e1" alt="Most Used Languages" />
+
+  <br/><br/>
+
+  <img src="https://streak-stats.demolab.com?user=likharlakshya456-boop&hide_border=true&background=0B1222&ring=38BDF8&fire=34D399&currStreakNum=E0F2FE&currStreakLabel=38BDF8&sideNums=A5B4FC&sideLabels=64748B&dates=475569&border_radius=16" alt="GitHub Streak" />
+
+  <br/><br/>
+
+  <img src="https://github-profile-trophy.vercel.app/?username=likharlakshya456-boop&no-frame=true&no-bg=true&row=2&column=4&margin-w=8&margin-h=8&title_color=38bdf8&text_color=cbd5e1&ring_color=818cf8" alt="GitHub Trophies" />
 
 </div>
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### 📈 Contribution Graph
 
 <div align="center">
+
+  <img src="https://activity-graph.vercel.app/graph?username=likharlakshya456-boop&bg_color=0b1222&color=cbd5e1&line=38bdf8&point=818cf8&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+
+  <br/><br/>
+
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likharlakshya456-boop/likharlakshya456-boop/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/likharlakshya456-boop/likharlakshya456-boop/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/likharlakshya456-boop/likharlakshya456-boop/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
+
 </div>
 
 <br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Ship fast. Verify everything. Keep the signal high." />
+<img src="./assets/footer.svg" width="100%" alt="Ship fast. Verify everything. Keep the signal high. Star what you like." />
