@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" role="img" aria-label="Systems architecture layers: Interfaces, APIs and Backend, AI and Automation, Deploy and Edge">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#090f1d"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @keyframes flow {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      .arrow { stroke-dasharray: 5 5; animation: flow 2.1s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="182" rx="16" fill="#070c16" stroke="#1e293b" stroke-width="1.2"/>
+  <text class="mono" x="28" y="30" font-size="11.5" fill="#64748b" letter-spacing="1.4">END-TO-END DELIVERY FLOW</text>
+
+  <!-- Connector arrows -->
+  <path class="arrow" d="M 294 106 L 326 106" stroke="#38bdf8" stroke-width="2" fill="none"/>
+  <polygon points="326,101 335,106 326,111" fill="#38bdf8"/>
+
+  <path class="arrow" d="M 594 106 L 626 106" stroke="#818cf8" stroke-width="2" fill="none"/>
+  <polygon points="626,101 635,106 626,111" fill="#818cf8"/>
+
+  <path class="arrow" d="M 894 106 L 926 106" stroke="#34d399" stroke-width="2" fill="none"/>
+  <polygon points="926,101 935,106 926,111" fill="#34d399"/>
+
+  <!-- Card 1 -->
+  <g transform="translate(26, 48)">
+    <rect width="266" height="114" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="0" y="0" width="266" height="3" rx="1.5" fill="#38bdf8"/>
+    <text class="mono" x="18" y="28" font-size="11" fill="#38bdf8">01 · INTERFACES</text>
+    <text class="sans" x="18" y="54" font-size="17" font-weight="700" fill="#f1f5f9">Web &amp; Dashboards</text>
+    <text class="mono" x="18" y="79" font-size="11.5" fill="#94a3b8">React · Next.js · Tailwind</text>
+    <text class="mono" x="18" y="98" font-size="11.5" fill="#94a3b8">HTML5 · CSS3 · Chart.js</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(336, 48)">
+    <rect width="256" height="114" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="0" y="0" width="256" height="3" rx="1.5" fill="#818cf8"/>
+    <text class="mono" x="18" y="28" font-size="11" fill="#a5b4fc">02 · BACKEND &amp; DATA</text>
+    <text class="sans" x="18" y="54" font-size="17" font-weight="700" fill="#f1f5f9">APIs &amp; Persistence</text>
+    <text class="mono" x="18" y="79" font-size="11.5" fill="#94a3b8">Python · FastAPI · Flask</text>
+    <text class="mono" x="18" y="98" font-size="11.5" fill="#94a3b8">Laravel 13 · MySQL · SQL</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(636, 48)">
+    <rect width="256" height="114" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="0" y="0" width="256" height="3" rx="1.5" fill="#c084fc"/>
+    <text class="mono" x="18" y="28" font-size="11" fill="#d8b4fe">03 · AI &amp; AUTOMATION</text>
+    <text class="sans" x="18" y="54" font-size="17" font-weight="700" fill="#f1f5f9">Agents &amp; Pipelines</text>
+    <text class="mono" x="18" y="79" font-size="11.5" fill="#94a3b8">DAG Orchestration · LLMs</text>
+    <text class="mono" x="18" y="98" font-size="11.5" fill="#94a3b8">Scraping · FFmpeg · CLI</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(936, 48)">
+    <rect width="238" height="114" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="0" y="0" width="238" height="3" rx="1.5" fill="#34d399"/>
+    <text class="mono" x="18" y="28" font-size="11" fill="#34d399">04 · SHIP &amp; EDGE</text>
+    <text class="sans" x="18" y="54" font-size="17" font-weight="700" fill="#f1f5f9">Production Deploy</text>
+    <text class="mono" x="18" y="79" font-size="11.5" fill="#94a3b8">Cloudflare Workers</text>
+    <text class="mono" x="18" y="98" font-size="11.5" fill="#94a3b8">Netlify · GitHub Pages</text>
+  </g>
+</svg>

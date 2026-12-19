@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Lakshya Likhar - Full-Stack, Python Automation and AI Workflow Systems">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0b1222"/>
+      <stop offset="100%" stop-color="#0d152a"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="85%" cy="75%" r="46%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="72%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.45"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1198" height="318" rx="20"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; r: 4.5; }
+        50% { opacity: 0.45; r: 5.5; }
+      }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 36; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes scanBar {
+        0% { transform: translateX(-340px); }
+        100% { transform: translateX(1240px); }
+      }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      .flow { stroke-dasharray: 6 6; animation: dashFlow 2.6s linear infinite; }
+      .scan { animation: scanBar 6.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Base canvas -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <rect width="1200" height="320" fill="url(#glowCyan)"/>
+    <rect width="1200" height="320" fill="url(#glowIndigo)"/>
+
+    <!-- Animated top hairline sweep -->
+    <rect x="0" y="0" width="1200" height="2" fill="#1e293b"/>
+    <rect class="scan" x="0" y="0" width="320" height="2.5" fill="url(#accent)"/>
+
+    <!-- Right-side stylized DAG / Multi-Agent topology -->
+    <g transform="translate(790, 44)" opacity="0.92">
+      <!-- Outer subtle panel -->
+      <rect x="0" y="0" width="356" height="232" rx="14" fill="#0b1324" fill-opacity="0.72" stroke="#1e293b" stroke-width="1"/>
+      <text class="mono" x="18" y="24" font-size="11" fill="#64748b" letter-spacing="1.2">PIPELINE.TOPOLOGY</text>
+      <circle cx="322" cy="20" r="3.5" fill="#334155"/>
+      <circle cx="334" cy="20" r="3.5" fill="#334155"/>
+      <line x1="16" y1="36" x2="340" y2="36" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Animated edges -->
+      <path class="flow" d="M 96 86 L 146 86" stroke="#38bdf8" stroke-width="1.6" fill="none"/>
+      <path class="flow" d="M 96 86 C 122 86, 120 154, 146 154" stroke="#818cf8" stroke-width="1.6" fill="none"/>
+      <path class="flow" d="M 244 86 C 266 86, 264 120, 278 120" stroke="#38bdf8" stroke-width="1.6" fill="none"/>
+      <path class="flow" d="M 244 154 C 266 154, 264 120, 278 120" stroke="#34d399" stroke-width="1.6" fill="none"/>
+
+      <!-- Node 1: Input -->
+      <rect x="20" y="64" width="76" height="44" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+      <text class="mono" x="58" y="83" text-anchor="middle" font-size="10" fill="#38bdf8">INPUT</text>
+      <text class="mono" x="58" y="97" text-anchor="middle" font-size="9.5" fill="#cbd5e1">signals</text>
+
+      <!-- Node 2: Agents -->
+      <rect x="146" y="64" width="98" height="44" rx="8" fill="#0f172a" stroke="#818cf8" stroke-width="1.2"/>
+      <text class="mono" x="195" y="83" text-anchor="middle" font-size="10" fill="#a5b4fc">ORCHESTRATE</text>
+      <text class="mono" x="195" y="97" text-anchor="middle" font-size="9.5" fill="#cbd5e1">Python DAG</text>
+
+      <!-- Node 3: Data / Web -->
+      <rect x="146" y="132" width="98" height="44" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+      <text class="mono" x="195" y="151" text-anchor="middle" font-size="10" fill="#38bdf8">FULL-STACK</text>
+      <text class="mono" x="195" y="165" text-anchor="middle" font-size="9.5" fill="#cbd5e1">API · UI</text>
+
+      <!-- Node 4: Ship -->
+      <rect x="278" y="98" width="60" height="44" rx="8" fill="#06221c" stroke="#34d399" stroke-width="1.2"/>
+      <text class="mono" x="308" y="117" text-anchor="middle" font-size="10" fill="#34d399">SHIP</text>
+      <text class="mono" x="308" y="131" text-anchor="middle" font-size="9.5" fill="#a7f3d0">live</text>
+
+      <!-- Terminal footer readout -->
+      <line x1="16" y1="194" x2="340" y2="194" stroke="#1e293b" stroke-width="1"/>
+      <circle class="pulse" cx="28" cy="213" r="4.5" fill="#34d399"/>
+      <text class="mono" x="42" y="217" font-size="11" fill="#94a3b8">deployments: <tspan fill="#e2e8f0">4 live</tspan>  ·  region: <tspan fill="#38bdf8">IN / Global</tspan></text>
+    </g>
+
+    <!-- Left-side Identity -->
+    <g transform="translate(56, 58)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="244" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+      <circle class="pulse" cx="18" cy="14" r="4" fill="#34d399"/>
+      <text class="mono" x="30" y="18.5" font-size="11.5" fill="#cbd5e1" letter-spacing="0.9">BUILDING REAL SYSTEMS</text>
+
+      <!-- Name -->
+      <text class="sans" x="0" y="92" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1.2">Lakshya Likhar</text>
+
+      <!-- Accent bar -->
+      <rect x="0" y="110" width="96" height="4" rx="2" fill="url(#accent)"/>
+
+      <!-- Role tagline -->
+      <text class="sans" x="0" y="148" font-size="21" font-weight="500" fill="#cbd5e1">
+        Full-Stack Developer  <tspan fill="#475569">•</tspan>  Python Automation  <tspan fill="#475569">•</tspan>  AI Workflows
+      </text>
+
+      <!-- Sub-meta chips -->
+      <g transform="translate(0, 174)">
+        <rect x="0" y="0" width="150" height="30" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <text class="mono" x="14" y="19.5" font-size="11.5" fill="#94a3b8">loc: <tspan fill="#e2e8f0">Indore, IN</tspan></text>
+
+        <rect x="162" y="0" width="212" height="30" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <text class="mono" x="176" y="19.5" font-size="11.5" fill="#94a3b8">stack: <tspan fill="#38bdf8">Py · JS · PHP · AI</tspan></text>
+
+        <rect x="386" y="0" width="168" height="30" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <text class="mono" x="400" y="19.5" font-size="11.5" fill="#94a3b8">brand: <tspan fill="#a5b4fc">Socialkaroo</tspan></text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="318" rx="20" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+</svg>
