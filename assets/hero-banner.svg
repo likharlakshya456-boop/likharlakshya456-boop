@@ -13,6 +13,10 @@
       <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="110%" r="55%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8"/>
       <stop offset="55%" stop-color="#818cf8"/>
@@ -26,6 +30,9 @@
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.45"/>
     </pattern>
+    <filter id="soft" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
     <clipPath id="frame">
       <rect x="1" y="1" width="1198" height="318" rx="20"/>
     </clipPath>
@@ -44,9 +51,21 @@
         0% { transform: translateX(-340px); }
         100% { transform: translateX(1240px); }
       }
+      @keyframes driftA {
+        0% { transform: translate(0, 0) scale(1); }
+        50% { transform: translate(90px, -46px) scale(1.12); }
+        100% { transform: translate(0, 0) scale(1); }
+      }
+      @keyframes driftB {
+        0% { transform: translate(0, 0) scale(1); }
+        50% { transform: translate(-74px, 52px) scale(1.1); }
+        100% { transform: translate(0, 0) scale(1); }
+      }
       .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
       .flow { stroke-dasharray: 6 6; animation: dashFlow 2.6s linear infinite; }
       .scan { animation: scanBar 6.5s ease-in-out infinite; }
+      .auroraA { animation: driftA 15s ease-in-out infinite; }
+      .auroraB { animation: driftB 19s ease-in-out infinite; }
     </style>
   </defs>
 
@@ -56,6 +75,15 @@
     <rect width="1200" height="320" fill="url(#dots)"/>
     <rect width="1200" height="320" fill="url(#glowCyan)"/>
     <rect width="1200" height="320" fill="url(#glowIndigo)"/>
+    <rect width="1200" height="320" fill="url(#glowEmerald)"/>
+
+    <!-- Drifting aurora blobs (behind all content) -->
+    <g class="auroraA">
+      <circle cx="360" cy="300" r="150" fill="#38bdf8" opacity="0.10" filter="url(#soft)"/>
+    </g>
+    <g class="auroraB">
+      <circle cx="830" cy="36" r="130" fill="#818cf8" opacity="0.10" filter="url(#soft)"/>
+    </g>
 
     <!-- Animated top hairline sweep -->
     <rect x="0" y="0" width="1200" height="2" fill="#1e293b"/>
@@ -131,6 +159,15 @@
         <rect x="386" y="0" width="168" height="30" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
         <text class="mono" x="400" y="19.5" font-size="11.5" fill="#94a3b8">brand: <tspan fill="#a5b4fc">Socialkaroo</tspan></text>
       </g>
+
+      <!-- Bottom stats readout -->
+      <line x1="0" y1="226" x2="700" y2="226" stroke="#1e293b" stroke-width="1"/>
+      <text class="mono" x="0" y="250" font-size="12" fill="#64748b" letter-spacing="0.4">
+        repos <tspan fill="#e2e8f0">8</tspan>
+        <tspan fill="#334155">  ·  </tspan>live systems <tspan fill="#34d399">4</tspan>
+        <tspan fill="#334155">  ·  </tspan>backtest strategies <tspan fill="#38bdf8">23</tspan>
+        <tspan fill="#334155">  ·  </tspan>status <tspan fill="#a5b4fc">shipping</tspan>
+      </text>
     </g>
   </g>
 
