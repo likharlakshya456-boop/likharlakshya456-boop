@@ -1,3 +1,6 @@
+<!-- hero-banner.svg — profile hero, 1200x320. Palette: #38bdf8/#818cf8/#34d399 on #0b1222. STATS SYNC: the three numbers at the bottom (repos / live systems / backtest strategies) must match
+     the `stats` dict in README.md (`> whoami`). `.github/scripts/validate.py` fails CI if they drift.
+     See assets/README.md for the edit guide. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Lakshya Likhar - Full-Stack, Python Automation and AI Workflow Systems">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -66,6 +69,7 @@
       .scan { animation: scanBar 6.5s ease-in-out infinite; }
       .auroraA { animation: driftA 15s ease-in-out infinite; }
       .auroraB { animation: driftB 19s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
@@ -93,7 +97,7 @@
     <g transform="translate(790, 44)" opacity="0.92">
       <!-- Outer subtle panel -->
       <rect x="0" y="0" width="356" height="232" rx="14" fill="#0b1324" fill-opacity="0.72" stroke="#1e293b" stroke-width="1"/>
-      <text class="mono" x="18" y="24" font-size="11" fill="#64748b" letter-spacing="1.2">PIPELINE.TOPOLOGY</text>
+      <text class="mono" x="18" y="24" font-size="12.5" fill="#64748b" letter-spacing="1.2">PIPELINE.TOPOLOGY</text>
       <circle cx="322" cy="20" r="3.5" fill="#334155"/>
       <circle cx="334" cy="20" r="3.5" fill="#334155"/>
       <line x1="16" y1="36" x2="340" y2="36" stroke="#1e293b" stroke-width="1"/>
@@ -106,28 +110,28 @@
 
       <!-- Node 1: Input -->
       <rect x="20" y="64" width="76" height="44" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
-      <text class="mono" x="58" y="83" text-anchor="middle" font-size="10" fill="#38bdf8">INPUT</text>
-      <text class="mono" x="58" y="97" text-anchor="middle" font-size="9.5" fill="#cbd5e1">signals</text>
+      <text class="mono" x="58" y="83" text-anchor="middle" font-size="11.5" fill="#38bdf8">INPUT</text>
+      <text class="mono" x="58" y="97" text-anchor="middle" font-size="11" fill="#cbd5e1">signals</text>
 
       <!-- Node 2: Agents -->
       <rect x="146" y="64" width="98" height="44" rx="8" fill="#0f172a" stroke="#818cf8" stroke-width="1.2"/>
-      <text class="mono" x="195" y="83" text-anchor="middle" font-size="10" fill="#a5b4fc">ORCHESTRATE</text>
-      <text class="mono" x="195" y="97" text-anchor="middle" font-size="9.5" fill="#cbd5e1">Python DAG</text>
+      <text class="mono" x="195" y="83" text-anchor="middle" font-size="11.5" fill="#a5b4fc">ORCHESTRATE</text>
+      <text class="mono" x="195" y="97" text-anchor="middle" font-size="11" fill="#cbd5e1">Python DAG</text>
 
       <!-- Node 3: Data / Web -->
       <rect x="146" y="132" width="98" height="44" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
-      <text class="mono" x="195" y="151" text-anchor="middle" font-size="10" fill="#38bdf8">FULL-STACK</text>
-      <text class="mono" x="195" y="165" text-anchor="middle" font-size="9.5" fill="#cbd5e1">API · UI</text>
+      <text class="mono" x="195" y="151" text-anchor="middle" font-size="11.5" fill="#38bdf8">FULL-STACK</text>
+      <text class="mono" x="195" y="165" text-anchor="middle" font-size="11" fill="#cbd5e1">API · UI</text>
 
       <!-- Node 4: Ship -->
       <rect x="278" y="98" width="60" height="44" rx="8" fill="#06221c" stroke="#34d399" stroke-width="1.2"/>
-      <text class="mono" x="308" y="117" text-anchor="middle" font-size="10" fill="#34d399">SHIP</text>
-      <text class="mono" x="308" y="131" text-anchor="middle" font-size="9.5" fill="#a7f3d0">live</text>
+      <text class="mono" x="308" y="117" text-anchor="middle" font-size="11.5" fill="#34d399">SHIP</text>
+      <text class="mono" x="308" y="131" text-anchor="middle" font-size="11" fill="#a7f3d0">live</text>
 
       <!-- Terminal footer readout -->
       <line x1="16" y1="194" x2="340" y2="194" stroke="#1e293b" stroke-width="1"/>
       <circle class="pulse" cx="28" cy="213" r="4.5" fill="#34d399"/>
-      <text class="mono" x="42" y="217" font-size="11" fill="#94a3b8">deployments: <tspan fill="#e2e8f0">4 live</tspan>  ·  region: <tspan fill="#38bdf8">IN / Global</tspan></text>
+      <text class="mono" x="42" y="217" font-size="11.5" fill="#94a3b8">deployments: <tspan fill="#e2e8f0">4 live</tspan>  ·  region: <tspan fill="#38bdf8">IN / Global</tspan></text>
     </g>
 
     <!-- Left-side Identity -->
@@ -135,7 +139,7 @@
       <!-- Eyebrow pill -->
       <rect x="0" y="0" width="244" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
       <circle class="pulse" cx="18" cy="14" r="4" fill="#34d399"/>
-      <text class="mono" x="30" y="18.5" font-size="11.5" fill="#cbd5e1" letter-spacing="0.9">BUILDING REAL SYSTEMS</text>
+      <text class="mono" x="30" y="18.5" font-size="13" fill="#cbd5e1" letter-spacing="0.9">BUILDING REAL SYSTEMS</text>
 
       <!-- Name -->
       <text class="sans" x="0" y="92" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1.2">Lakshya Likhar</text>
@@ -150,19 +154,19 @@
 
       <!-- Sub-meta chips -->
       <g transform="translate(0, 174)">
-        <rect x="0" y="0" width="150" height="30" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
-        <text class="mono" x="14" y="19.5" font-size="11.5" fill="#94a3b8">loc: <tspan fill="#e2e8f0">Indore, IN</tspan></text>
+        <rect x="0" y="0" width="158" height="30" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <text class="mono" x="14" y="19.5" font-size="13" fill="#94a3b8">loc: <tspan fill="#e2e8f0">Indore, IN</tspan></text>
 
-        <rect x="162" y="0" width="212" height="30" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
-        <text class="mono" x="176" y="19.5" font-size="11.5" fill="#94a3b8">stack: <tspan fill="#38bdf8">Py · JS · PHP · AI</tspan></text>
+        <rect x="170" y="0" width="236" height="30" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <text class="mono" x="184" y="19.5" font-size="13" fill="#94a3b8">stack: <tspan fill="#38bdf8">Py · JS · PHP · AI</tspan></text>
 
-        <rect x="386" y="0" width="168" height="30" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
-        <text class="mono" x="400" y="19.5" font-size="11.5" fill="#94a3b8">brand: <tspan fill="#a5b4fc">Socialkaroo</tspan></text>
+        <rect x="418" y="0" width="196" height="30" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <text class="mono" x="432" y="19.5" font-size="13" fill="#94a3b8">brand: <tspan fill="#a5b4fc">Socialkaroo</tspan></text>
       </g>
 
       <!-- Bottom stats readout -->
       <line x1="0" y1="226" x2="700" y2="226" stroke="#1e293b" stroke-width="1"/>
-      <text class="mono" x="0" y="250" font-size="12" fill="#64748b" letter-spacing="0.4">
+      <text class="mono" x="0" y="250" font-size="13.5" fill="#64748b" letter-spacing="0.4">
         repos <tspan fill="#e2e8f0">8</tspan>
         <tspan fill="#334155">  ·  </tspan>live systems <tspan fill="#34d399">4</tspan>
         <tspan fill="#334155">  ·  </tspan>backtest strategies <tspan fill="#38bdf8">23</tspan>

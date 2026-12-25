@@ -1,3 +1,4 @@
+<!-- ribbon.svg — availability banner, 1200x64. Review quarterly; update README availability line too. See assets/README.md. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Available for freelance, collaborations and contract work">
   <defs>
     <linearGradient id="rbg" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -37,6 +38,7 @@
       .rDot { animation: rbPulse 2.2s ease-in-out infinite; }
       .rSweep { animation: rbSweep 4.8s ease-in-out infinite; }
       .rCaret { animation: rbBlink 1.4s step-end infinite; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
@@ -51,10 +53,10 @@
     <!-- left: status pill -->
     <rect x="20" y="16" width="176" height="32" rx="16" fill="#06221c" stroke="#14532d" stroke-width="1"/>
     <circle class="rDot" cx="40" cy="32" r="5" fill="#34d399"/>
-    <text class="mono" x="56" y="36.5" font-size="12" fill="#a7f3d0" letter-spacing="1.1">AVAILABLE NOW</text>
+    <text class="mono" x="56" y="36.5" font-size="13.5" fill="#a7f3d0" letter-spacing="1.1">AVAILABLE NOW</text>
 
     <!-- message -->
-    <text class="mono" x="216" y="36.5" font-size="13" fill="#cbd5e1">
+    <text class="mono" x="216" y="36.5" font-size="14" fill="#cbd5e1">
       for <tspan fill="#e2e8f0" font-weight="700">freelance</tspan>
       <tspan fill="#475569"> · </tspan><tspan fill="#e2e8f0" font-weight="700">collaborations</tspan>
       <tspan fill="#475569"> · </tspan><tspan fill="#e2e8f0" font-weight="700">contract builds</tspan>
@@ -62,10 +64,10 @@
     </text>
 
     <!-- right: contact -->
-    <g transform="translate(838, 0)">
-      <rect x="0" y="16" width="342" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <g transform="translate(830, 0)">
+      <rect x="0" y="16" width="352" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
       <text class="mono" x="16" y="36.5" font-size="12.5" fill="#64748b">
-        &#9993; <tspan fill="#38bdf8">likharlakshya456@gmail.com</tspan><tspan class="rCaret" fill="#34d399">_</tspan>
+        &#9993; <tspan fill="#38bdf8">likharlakshya456 [at] gmail [dot] com</tspan><tspan class="rCaret" fill="#34d399">_</tspan>
       </text>
     </g>
   </g>

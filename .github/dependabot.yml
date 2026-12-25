@@ -1,0 +1,17 @@
+name: Dependabot (GitHub Actions pins)
+
+# Actions in this repo are pinned to commit SHAs, so Dependabot opens a PR
+# whenever a pinned action releases a new version. Review the diff, confirm
+# the new SHA matches the upstream tag, then merge.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "ci"
+    labels:
+      - "dependencies"
+      - "github-actions"
+    open-pull-requests-limit: 5

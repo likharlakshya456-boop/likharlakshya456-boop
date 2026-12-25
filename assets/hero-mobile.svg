@@ -1,0 +1,96 @@
+<!-- hero-mobile.svg — phone-width hero, 400x540 (authored at phone scale, not a scaled 1200px banner).
+     Used by README.md via <picture> below 720px. Static on purpose: no motion at all.
+     Numbers here must match the `stats` dict in README.md; validate.py checks this file and the
+     desktop banner. Keep the copy in sync when you edit the wide version. See assets/README.md. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" width="400" height="540" role="img" aria-label="Lakshya Likhar — Full-Stack Developer, Python Automation and AI Workflows, with a four-stage delivery pipeline and current stats">
+  <defs>
+    <linearGradient id="mbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="55%" stop-color="#0b1222"/>
+      <stop offset="100%" stop-color="#0d152a"/>
+    </linearGradient>
+    <linearGradient id="mtitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <linearGradient id="maccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="mglow" cx="20%" cy="8%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="mframe">
+      <rect x="1" y="1" width="398" height="538" rx="18"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#mframe)">
+    <rect width="400" height="540" fill="url(#mbg)"/>
+    <rect width="400" height="540" fill="url(#mglow)"/>
+
+    <!-- Eyebrow pill -->
+    <rect x="24" y="26" width="232" height="26" rx="13" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="42" cy="39" r="4" fill="#34d399"/>
+    <text class="mono" x="54" y="43.5" font-size="11.5" fill="#cbd5e1" letter-spacing="0.6">BUILDING REAL SYSTEMS</text>
+
+    <!-- Name -->
+    <text class="sans" x="24" y="102" font-size="38" font-weight="800" fill="url(#mtitle)" letter-spacing="-0.8">Lakshya</text>
+    <text class="sans" x="24" y="142" font-size="38" font-weight="800" fill="url(#mtitle)" letter-spacing="-0.8">Likhar</text>
+
+    <!-- Accent bar -->
+    <rect x="24" y="158" width="84" height="4" rx="2" fill="url(#maccent)"/>
+
+    <!-- Tagline -->
+    <text class="sans" x="24" y="188" font-size="14.5" font-weight="500" fill="#cbd5e1">Full-Stack Developer · Python Automation</text>
+    <text class="sans" x="24" y="210" font-size="14.5" font-weight="500" fill="#cbd5e1">Multi-Agent AI Workflows</text>
+
+    <line x1="24" y1="232" x2="376" y2="232" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Pipeline label -->
+    <text class="mono" x="24" y="254" font-size="11.5" fill="#64748b" letter-spacing="1.2">DELIVERY.PIPELINE</text>
+
+    <!-- Four stacked stages -->
+    <g>
+      <rect x="24" y="266" width="352" height="36" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+      <text class="mono" x="40" y="289" font-size="12.5" fill="#38bdf8">01 · INPUT</text>
+      <text class="mono" x="132" y="289" font-size="12.5" fill="#94a3b8">signals</text>
+
+      <line x1="200" y1="302" x2="200" y2="310" stroke="#1e293b" stroke-width="1.5"/>
+
+      <rect x="24" y="310" width="352" height="36" rx="9" fill="#0f172a" stroke="#818cf8" stroke-width="1.2"/>
+      <text class="mono" x="40" y="333" font-size="12.5" fill="#a5b4fc">02 · ORCHESTRATE</text>
+      <text class="mono" x="182" y="333" font-size="12.5" fill="#94a3b8">Python DAG</text>
+
+      <line x1="200" y1="346" x2="200" y2="354" stroke="#1e293b" stroke-width="1.5"/>
+
+      <rect x="24" y="354" width="352" height="36" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+      <text class="mono" x="40" y="377" font-size="12.5" fill="#38bdf8">03 · FULL-STACK</text>
+      <text class="mono" x="182" y="377" font-size="12.5" fill="#94a3b8">API · UI</text>
+
+      <line x1="200" y1="390" x2="200" y2="398" stroke="#1e293b" stroke-width="1.5"/>
+
+      <rect x="24" y="398" width="352" height="36" rx="9" fill="#06221c" stroke="#34d399" stroke-width="1.2"/>
+      <text class="mono" x="40" y="421" font-size="12.5" fill="#34d399">04 · SHIP</text>
+      <text class="mono" x="132" y="421" font-size="12.5" fill="#a7f3d0">live</text>
+    </g>
+
+    <line x1="24" y1="456" x2="376" y2="456" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Stats (mirror of README `stats` dict) -->
+    <text class="mono" x="24" y="480" font-size="12.5" fill="#64748b">repos <tspan fill="#e2e8f0">8</tspan>  ·  live systems <tspan fill="#34d399">4</tspan>  ·  backtests <tspan fill="#38bdf8">23</tspan></text>
+
+    <!-- Footer row -->
+    <circle cx="30" cy="506" r="4" fill="#34d399"/>
+    <text class="mono" x="42" y="510" font-size="11.5" fill="#94a3b8">Indore, India  ·  shipping</text>
+  </g>
+
+  <rect x="1" y="1" width="398" height="538" rx="18" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+</svg>

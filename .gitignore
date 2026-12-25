@@ -1,0 +1,37 @@
+# Generated / build output
+dist/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+
+# Node (not used here yet, ignored for future tooling)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets / env
+.env
+.env.*
+!.env.example
+
+# Local validation artifacts
+.lycheecache

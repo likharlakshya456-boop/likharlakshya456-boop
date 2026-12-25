@@ -1,3 +1,4 @@
+<!-- avatar.svg — LL monogram, 200x200. Palette: #38bdf8 / #818cf8 / #34d399 on #0b1222. See assets/README.md. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Lakshya Likhar — LL monogram">
   <defs>
     <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -25,6 +26,7 @@
       .orbitA { animation: spinCW 10s linear infinite; transform-box: view-box; transform-origin: 100px 100px; }
       .orbitB { animation: spinCCW 16s linear infinite; transform-box: view-box; transform-origin: 100px 100px; }
       .pt { animation: softPulse 2.4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 

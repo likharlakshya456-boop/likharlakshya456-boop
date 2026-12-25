@@ -1,0 +1,72 @@
+<!-- system-map-mobile.svg — phone-width delivery-flow diagram, 400x560 (authored at phone scale).
+     Used by README.md via <picture> below 720px; replaces the 1200px system-map.svg there.
+     Static on purpose: no motion at all. See assets/README.md. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560" role="img" aria-label="Delivery flow in four stacked layers: Interfaces, Backend and Data, AI and Automation, Ship and Edge">
+  <defs>
+    <linearGradient id="smbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c16"/>
+      <stop offset="100%" stop-color="#0b1222"/>
+    </linearGradient>
+    <linearGradient id="smcard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#090f1d"/>
+    </linearGradient>
+    <clipPath id="smframe">
+      <rect x="1" y="1" width="398" height="558" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#smframe)">
+    <rect width="400" height="560" fill="url(#smbg)"/>
+
+    <text class="mono" x="22" y="32" font-size="12" fill="#64748b" letter-spacing="1.3">END-TO-END DELIVERY FLOW</text>
+
+    <!-- 01 Interfaces -->
+    <rect x="18" y="48" width="364" height="110" rx="12" fill="url(#smcard)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="18" y="48" width="364" height="3" rx="1.5" fill="#38bdf8"/>
+    <text class="mono" x="34" y="74" font-size="11.5" fill="#38bdf8" letter-spacing="0.8">01 · INTERFACES</text>
+    <text class="sans" x="34" y="100" font-size="16" font-weight="700" fill="#f1f5f9">Web &amp; Dashboards</text>
+    <text class="mono" x="34" y="122" font-size="12" fill="#94a3b8">React · Next.js · Tailwind</text>
+    <text class="mono" x="34" y="142" font-size="12" fill="#94a3b8">HTML5 · CSS3 · Chart.js</text>
+
+    <path d="M 200 158 L 200 168" stroke="#1e293b" stroke-width="2"/>
+    <polygon points="194,166 206,166 200,174" fill="#1e293b"/>
+
+    <!-- 02 Backend & Data -->
+    <rect x="18" y="176" width="364" height="110" rx="12" fill="url(#smcard)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="18" y="176" width="364" height="3" rx="1.5" fill="#818cf8"/>
+    <text class="mono" x="34" y="202" font-size="11.5" fill="#a5b4fc" letter-spacing="0.8">02 · BACKEND &amp; DATA</text>
+    <text class="sans" x="34" y="228" font-size="16" font-weight="700" fill="#f1f5f9">APIs &amp; Persistence</text>
+    <text class="mono" x="34" y="250" font-size="12" fill="#94a3b8">Python · FastAPI · Flask</text>
+    <text class="mono" x="34" y="270" font-size="12" fill="#94a3b8">Laravel 13 · MySQL · SQL</text>
+
+    <path d="M 200 286 L 200 296" stroke="#1e293b" stroke-width="2"/>
+    <polygon points="194,294 206,294 200,302" fill="#1e293b"/>
+
+    <!-- 03 AI & Automation -->
+    <rect x="18" y="304" width="364" height="110" rx="12" fill="url(#smcard)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="18" y="304" width="364" height="3" rx="1.5" fill="#c084fc"/>
+    <text class="mono" x="34" y="330" font-size="11.5" fill="#d8b4fe" letter-spacing="0.8">03 · AI &amp; AUTOMATION</text>
+    <text class="sans" x="34" y="356" font-size="16" font-weight="700" fill="#f1f5f9">Agents &amp; Pipelines</text>
+    <text class="mono" x="34" y="378" font-size="12" fill="#94a3b8">DAG Orchestration · LLMs</text>
+    <text class="mono" x="34" y="398" font-size="12" fill="#94a3b8">Scraping · FFmpeg · CLI</text>
+
+    <path d="M 200 414 L 200 424" stroke="#1e293b" stroke-width="2"/>
+    <polygon points="194,422 206,422 200,430" fill="#1e293b"/>
+
+    <!-- 04 Ship & Edge -->
+    <rect x="18" y="432" width="364" height="110" rx="12" fill="url(#smcard)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="18" y="432" width="364" height="3" rx="1.5" fill="#34d399"/>
+    <text class="mono" x="34" y="458" font-size="11.5" fill="#34d399" letter-spacing="0.8">04 · SHIP &amp; EDGE</text>
+    <text class="sans" x="34" y="484" font-size="16" font-weight="700" fill="#f1f5f9">Production Deploy</text>
+    <text class="mono" x="34" y="506" font-size="12" fill="#94a3b8">Cloudflare Workers</text>
+    <text class="mono" x="34" y="526" font-size="12" fill="#94a3b8">Netlify · GitHub Pages</text>
+  </g>
+
+  <rect x="1" y="1" width="398" height="558" rx="16" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+</svg>
